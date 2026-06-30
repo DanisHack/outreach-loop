@@ -53,12 +53,19 @@ Collect prospects, the offer, and the optional follow-up threshold from the user
 
 For each prospect email, search sent mail using the Gmail MCP `search_threads` tool:
 - Query: `to:{email} in:sent`
-- Extract: the date of the most recent sent message to that address, and a brief subject/snippet.
+- Extract from the most recent sent message:
+  - Date sent
+  - Subject line and snippet
+  - Message ID (needed for `replyToMessageId` when drafting follow-ups)
+
+If `search_threads` returns multiple threads for the same recipient, use the thread containing the most recent sent message.
 
 Classify each prospect:
 - **New** — no sent mail found. Needs a cold outreach draft.
 - **Active** — sent mail exists and the most recent is within the follow-up threshold. No action needed right now.
 - **Cold** — sent mail exists but the most recent is older than the follow-up threshold. Needs a follow-up nudge.
+
+Also check for replies: if the prospect replied after your last sent message (check the thread for inbound messages), classify as **Active** regardless of the date — they responded, the ball is in your court. Note this in the output.
 
 ### Step 3: Draft messages
 
@@ -145,6 +152,11 @@ Then list specifics under each group:
 
 **Active — no action:**
 - [Name] at [Company] — last contacted [date]. Within window.
+
+**Replied — ball is in your court:**
+- [Name] at [Company] — they replied [date]. You need to respond, not follow up.
+
+If the "replied" group has entries, surface it first — these are the highest-priority items.
 
 End with: "All drafts are in Gmail. Review and send when ready. Nothing was sent."
 
