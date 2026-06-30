@@ -154,6 +154,26 @@ After:  [the version you actually sent]
 
 ---
 
+## What this does NOT do
+
+Be clear about what you're getting:
+
+- **No memory between runs.** Each invocation starts fresh. It doesn't know what it drafted last time, what you sent, or what happened after. You provide the prospect list, it works that list, then it's done.
+- **No sending.** It creates Gmail drafts. It never sends anything. You review every draft, edit it, and hit send yourself.
+- **No scheduling.** It doesn't queue follow-ups for next Tuesday. It doesn't set reminders. It runs when you invoke it.
+- **No CRM sync.** It doesn't write to Salesforce, HubSpot, a spreadsheet, or a database. The contact history it reads comes from your Gmail sent folder, live, each time.
+- **No automation.** It doesn't run on a timer, watch your inbox, or trigger itself. You run it when you want outreach drafted.
+
+### The gap this leaves open
+
+This skill does one thing well: draft good outreach and surface who needs attention, right now, from a list you give it.
+
+What it doesn't do is everything around that — remembering that you drafted Sarah on Monday, checking Thursday whether she replied, nudging you Friday to follow up, tracking the whole pipeline across weeks. That's orchestration: sequencing, memory that persists across sessions, running unprompted. Orchestration is a system, not a single skill. This is the single skill.
+
+The gap between "I drafted good outreach once" and "outreach runs without me" is real. This tool sits on one side of it. Building the bridge is a different problem.
+
+---
+
 ## File structure
 
 ```
