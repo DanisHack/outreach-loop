@@ -8,25 +8,24 @@ You give it a list of prospects and what you do. It checks your sent mail, class
 
 ## Install
 
-1. Clone this repo (or download it) somewhere on your machine:
+1. Clone this repo into your project:
 
 ```
+cd your-project
 git clone https://github.com/DanisHack/outreach-loop.git
 ```
 
-2. Add the skill to your Claude Code project. In your project's `.claude/settings.json` (or your user-level settings), add the path to SKILL.md:
+2. Copy the skill and its examples into your project's `.claude/skills/` directory:
 
-```json
-{
-  "skills": [
-    "/path/to/outreach-loop/SKILL.md"
-  ]
-}
+```
+mkdir -p .claude/skills
+cp outreach-loop/SKILL.md .claude/skills/outreach-loop.md
+cp -r outreach-loop/examples .claude/skills/examples
 ```
 
-Or, if you prefer, copy `SKILL.md` directly into your project's `.claude/skills/` directory.
+Claude Code automatically reads skill files from `.claude/skills/`. No config changes needed.
 
-3. Connect Gmail in Claude settings — the skill won't work without it.
+3. Connect Gmail — the skill won't work without it (see below).
 
 ---
 
