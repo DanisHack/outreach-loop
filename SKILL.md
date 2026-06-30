@@ -44,11 +44,17 @@ If any required input is missing, ask for it. Do not guess email addresses.
 
 ### Step 0: Check Gmail MCP
 
-Before doing anything, confirm the Gmail MCP connector is available by attempting a small operation (e.g., `search_threads` with a narrow query). If it fails or the tools are not available:
+Before doing anything, confirm Gmail access works. Check whether the Gmail MCP tools (`search_threads`, `create_draft`) are available in your current tool set.
 
-> **Stop.** Output exactly:
-> "Gmail is not connected. Connect it in Claude settings (claude.ai → Settings → Connected apps → Gmail), then run this again."
-> Then exit. Do not attempt workarounds.
+- **If the tools don't exist** (not in your tool list at all): Gmail MCP is not connected. Stop and output:
+  "Gmail is not connected. Connect it in Claude settings (claude.ai → Settings → Connected apps → Gmail), then run this again."
+  Then exit. Do not attempt workarounds.
+
+- **If the tools exist**, run a quick `search_threads` query (e.g., `in:sent newer_than:1d`, page size 1) to verify the connection is live. If this call fails with an auth or permission error, stop and output:
+  "Gmail connection failed — likely a permissions issue. Reconnect Gmail in Claude settings and make sure read and draft access are granted."
+  Then exit.
+
+Only proceed to Step 1 after a successful Gmail check.
 
 ### Step 1: Gather inputs
 
