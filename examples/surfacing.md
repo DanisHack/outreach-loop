@@ -46,3 +46,24 @@ All drafts are in Gmail. Review and send when ready. Nothing was sent.
 5. **Gmail drafts exist.** 4 drafts total (2 cold + 2 follow-up) were created via `create_draft`. Nothing was sent.
 6. **Follow-up drafts are threaded.** The 2 follow-up drafts use `replyToMessageId` from the original sent messages, so they appear in the same Gmail thread.
 7. **Closing line is exact.** "All drafts are in Gmail. Review and send when ready. Nothing was sent."
+
+---
+
+## Error output examples (same voice)
+
+**Missing email for a prospect:**
+```
+Problem: No email provided for "James Wu at Orbital." Skipping — can't check history or create a draft without an email address. Provide it and run again.
+```
+
+**Gmail draft creation fails:**
+```
+Problem: Draft creation failed for Priya Patel (priya@nimbushealth.com). Gmail returned an error. The other 3 drafts were created successfully. Try creating Priya's draft manually or run the skill again for just her.
+```
+
+**All prospects are active:**
+```
+All 5 contacts were reached within the last 7 days. No drafts needed right now.
+```
+
+No fluff in errors. State what happened, what was affected, what to do.
