@@ -78,16 +78,13 @@ My offer: I build async onboarding flows for engineering teams that cut time-to-
 
 ## Before you use it: add your technique
 
-Open `SKILL.md` and find the placeholder:
+Open `SKILL.md` and find step 3, item 4 — the blockquote starting with:
 
 ```
-<!-- ========================================================
-   FOUNDER: YOUR REAL TECHNIQUE GOES HERE.
-   ...
-   ======================================================== -->
+> FOUNDER: REPLACE THIS BLOCK WITH YOUR REAL TECHNIQUE.
 ```
 
-Replace it with the one move that makes your outreach land. The rest of the template — the opening, the problem, the offer, the ask — is scaffolding. This section is the engine.
+Replace the entire blockquote with a direct instruction to Claude describing the one move that makes your outreach land. Write it the way you'd tell a smart assistant: "Always include X" or "Frame the ask as Y." The rest of the template — opening, problem, offer, ask — is scaffolding. This section is the engine.
 
 Until you fill it in, drafts will work but will be missing the thing that makes them yours.
 
@@ -134,23 +131,24 @@ quickly.
 I build async onboarding flows for engineering teams. Most of my customers
 cut time-to-first-commit from 4 weeks to under 7 days.
 
-[YOUR TECHNIQUE HERE — see SKILL.md]
+[YOUR TECHNIQUE — see SKILL.md step 3, item 4]
 
 Would a 15-minute call this week make sense to see if this fits?
 
 [Your name]
 ```
 
-<!-- ==========================================================
-FOUNDER: REPLACE THIS SECTION WITH YOUR REAL BEFORE/AFTER.
+### Your real before/after (replace this)
 
-Show the actual draft your skill produced for a real prospect,
-then the version you edited before sending. This proves the
-skill works and shows your voice layered on top of it.
-
-Before: [the raw draft the skill created]
-After:  [the version you actually sent]
-========================================================== -->
+> **FOUNDER:** Replace this section with a real example. Show the draft the
+> skill produced for an actual prospect, then the version you edited and sent.
+> This proves the skill works and shows your voice on top of it.
+>
+> **Before:** [paste the raw draft the skill created]
+>
+> **After:** [paste the version you actually sent]
+>
+> Delete this blockquote when you add yours.
 
 ---
 

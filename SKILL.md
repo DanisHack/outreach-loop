@@ -81,22 +81,26 @@ Write a short email — 4 to 6 sentences max. Structure:
 
 3. **The offer** — one sentence: what the founder builds, how it connects to that problem. No jargon, no superlatives.
 
-4. <!-- ========================================================
-   FOUNDER: YOUR REAL TECHNIQUE GOES HERE.
+4. **Your technique** — this is the most important part of the outreach.
 
-   This is the most important part of the outreach. Replace this
-   comment block with the one rule, angle, or move that makes
-   YOUR outreach land instead of getting ignored.
-
-   Examples of what might go here:
-   - A specific framing technique you've tested
-   - The exact kind of proof/artifact you attach
-   - A pattern for the "reason I'm writing NOW" line
-   - The social proof move that works in your space
-
-   Whatever it is — put it here. The rest of the template is
-   scaffolding. This section is the engine.
-   ======================================================== -->
+   > **FOUNDER: REPLACE THIS BLOCK WITH YOUR REAL TECHNIQUE.**
+   >
+   > The one rule, angle, or move that makes YOUR outreach land
+   > instead of getting ignored. Everything above is scaffolding.
+   > This section is the engine.
+   >
+   > Examples of what might go here:
+   > - A specific framing technique you've tested
+   > - The exact kind of proof/artifact you attach
+   > - A pattern for the "reason I'm writing NOW" line
+   > - The social proof move that works in your space
+   >
+   > Write it as a direct instruction to Claude, e.g.:
+   > "Include a one-line personal observation about their product
+   > that shows I actually used it. Not flattery — a specific
+   > detail only a real user would notice."
+   >
+   > Delete this entire blockquote and replace it with yours.
 
 5. **One ask** — a single, low-friction next step. "Worth a 15-min call this week?" or "Can I send a 2-min demo?" Never ask for multiple things.
 

@@ -25,7 +25,7 @@ Saw you're hiring 6 engineers off the back of your Series A. Congrats on the rou
 
 I build async onboarding flows for engineering teams. Most of my customers cut time-to-first-commit from 4 weeks to under 7 days.
 
-<!-- FOUNDER: YOUR TECHNIQUE GOES HERE — see SKILL.md section 4 -->
+[YOUR TECHNIQUE — see SKILL.md step 3, item 4]
 
 Would a 15-minute call this week make sense to see if this fits what you're building?
 
