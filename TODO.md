@@ -3,7 +3,7 @@
 Work through top-to-bottom. Each box gets checked on commit.
 
 - [x] **0.1 Scaffold** — .gitignore, README.md skeleton, SKILL.md stub, folder structure.
-- [ ] **1.1 SKILL.md** — Full skill definition: name, description, triggers, step-by-step instructions.
+- [x] **1.1 SKILL.md** — Full skill definition: name, description, triggers, step-by-step instructions.
 - [ ] **2.1 Outreach-drafting logic** — Draft cold/follow-up messages in operator voice. Clear placeholder for real technique.
 - [ ] **3.1 Contacted-tracking** — Read sent mail via Gmail MCP to find who's been contacted and when.
 - [ ] **4.1 Cold/follow-up surfacing** — Flag stale contacts, draft follow-ups as Gmail drafts.
