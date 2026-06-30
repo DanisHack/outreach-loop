@@ -160,6 +160,7 @@ Be clear about what you're getting:
 - **No scheduling.** It doesn't queue follow-ups for next Tuesday. It doesn't set reminders. It runs when you invoke it.
 - **No CRM sync.** It doesn't write to Salesforce, HubSpot, a spreadsheet, or a database. The contact history it reads comes from your Gmail sent folder, live, each time.
 - **No automation.** It doesn't run on a timer, watch your inbox, or trigger itself. You run it when you want outreach drafted.
+- **No awareness of other tools.** It doesn't know what your inbox-triage saw, what your morning-brief surfaced, or what any other skill did. It reads your Gmail sent folder directly and that's its only source of truth.
 
 ### The gap this leaves open
 

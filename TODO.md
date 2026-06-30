@@ -19,6 +19,6 @@ Work through top-to-bottom. Each box gets checked on commit.
 - [x] **8.2** Add examples/ reference to SKILL.md so Claude reads calibration files during execution.
 - [x] **8.3** Fix install instructions: use .claude/skills/ as primary method, not settings.json.
 - [x] **8.4** Fix voice violations in example drafts: remove "Congrats on the round", fix "Best," sign-off.
-- [ ] **8.5** Fix Step 0: distinguish missing tools from failed connection.
+- [x] **8.5** Fix Step 0: distinguish missing tools from failed connection.
 - [ ] **8.6** Add missing boundary callout: "doesn't know what your inbox-triage or morning-brief saw."
 - [ ] **8.7** Fix README worked example to match corrected voice and install method.
