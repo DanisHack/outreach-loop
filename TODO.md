@@ -9,4 +9,4 @@ Work through top-to-bottom. Each box gets checked on commit.
 - [x] **4.1 Cold/follow-up surfacing** — Flag stale contacts, draft follow-ups as Gmail drafts.
 - [x] **5.1 Output list** — "Draft these / follow up with these" in chief-of-staff voice.
 - [x] **6.1 README.md** — Install, connect Gmail, run, worked example with placeholder for real before/after.
-- [ ] **7.1 "What this does NOT do"** — Boundary section in README.
+- [x] **7.1 "What this does NOT do"** — Boundary section in README.
