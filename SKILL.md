@@ -2,6 +2,11 @@
 
 Draft cold outreach and follow-ups. Surface who's gone cold. Create Gmail drafts — never send.
 
+This skill includes calibration examples in the `examples/` directory next to this file:
+- `examples/drafts.md` — good/bad draft reference (read before drafting)
+- `examples/tracking.md` — contact classification reference
+- `examples/surfacing.md` — expected output format and error handling
+
 ---
 
 ## Triggers
@@ -68,6 +73,8 @@ Classify each prospect:
 Also check for replies: if the prospect replied after your last sent message (check the thread for inbound messages), classify as **Active** regardless of the date — they responded, the ball is in your court. Note this in the output.
 
 ### Step 3: Draft messages
+
+Before drafting, read `examples/drafts.md` in this skill's directory. It shows what a good draft looks like and what a bad one looks like. Use it to calibrate tone and structure. Do not copy the examples — they're a reference, not a template.
 
 For each prospect that needs action (New or Cold), draft a message.
 
