@@ -77,7 +77,7 @@ My offer: I build async onboarding flows for engineering teams that cut time-to-
 
 ## Before you use it: add your technique
 
-Open `SKILL.md` and find step 3, item 4 — the blockquote starting with:
+Open the skill file (`.claude/skills/outreach-loop.md` if you followed the install above, or `SKILL.md` in this repo) and find step 3, item 4 — the blockquote starting with:
 
 ```
 > FOUNDER: REPLACE THIS BLOCK WITH YOUR REAL TECHNIQUE.

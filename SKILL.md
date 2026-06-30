@@ -131,7 +131,7 @@ Write a shorter email — 2 to 3 sentences. Structure:
 
 #### Voice rules for all drafts
 
-- Write like a competent person, not a marketer. No filler. No "I'd love to" or "I believe" or "leverage" or "synergy."
+- Write like a competent person, not a marketer. No filler. No "I'd love to" or "I believe" or "leverage" or "synergy." No pleasantries — no "Congrats on the round," no "Love what you're building." Reference their context as setup for the problem, not as flattery.
 - Specific beats generic. "You shipped 3 integrations last quarter" beats "Your company is growing fast."
 - Short sentences. No compound-complex structures.
 - First person, conversational, direct. The reader should feel like a real person wrote this in 2 minutes, not that a tool generated it.
