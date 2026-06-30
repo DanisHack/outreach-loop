@@ -122,17 +122,17 @@ All drafts are in Gmail. Review and send when ready. Nothing was sent.
 ```
 Sarah —
 
-Saw you're hiring 6 engineers off the back of your Series A. The LinkedIn
-post about onboarding speed caught my eye — that gap between "signed offer"
-and "shipping code" gets expensive fast when you're scaling the team that
-quickly.
+Saw you're hiring 6 engineers off the back of your Series A. That gap
+between "signed offer" and "shipping code" gets expensive fast when
+you're scaling that quickly — your LinkedIn post about onboarding speed
+is what made me write.
 
-I build async onboarding flows for engineering teams. Most of my customers
-cut time-to-first-commit from 4 weeks to under 7 days.
+I build async onboarding flows for engineering teams. Most of my
+customers cut time-to-first-commit from 4 weeks to under 7 days.
 
 [YOUR TECHNIQUE — see SKILL.md step 3, item 4]
 
-Would a 15-minute call this week make sense to see if this fits?
+Worth a 15-minute call this week?
 
 [Your name]
 ```

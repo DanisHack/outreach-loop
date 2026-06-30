@@ -21,26 +21,25 @@ These examples show what the skill should and should not produce. Claude uses th
 
 Sarah —
 
-Saw you're hiring 6 engineers off the back of your Series A. Congrats on the round. The LinkedIn post about onboarding speed caught my eye — that gap between "signed offer" and "shipping code" gets expensive fast when you're scaling the team that quickly.
+Saw you're hiring 6 engineers off the back of your Series A. That gap between "signed offer" and "shipping code" gets expensive fast when you're scaling a team that quickly — your LinkedIn post about onboarding speed is what made me write.
 
 I build async onboarding flows for engineering teams. Most of my customers cut time-to-first-commit from 4 weeks to under 7 days.
 
 [YOUR TECHNIQUE — see SKILL.md step 3, item 4]
 
-Would a 15-minute call this week make sense to see if this fits what you're building?
+Worth a 15-minute call this week?
 
-Best,
 [Your name]
 
 ---
 
 ## What makes it good
 
-- Opens with something real (the Series A, the LinkedIn post). Not "I hope this finds you well."
+- Opens with something real (the Series A, the LinkedIn post) and goes straight to the problem. No "congrats," no pleasantries.
 - Names the specific problem (onboarding speed during rapid hiring). Not "your company is growing."
 - States the offer concretely with a number (4 weeks → 7 days). Not "we help teams scale."
-- One ask (15-min call). Not "let me know your thoughts or check out our website or follow us."
-- 5 sentences. No filler.
+- One ask (15-min call), phrased short. Not "let me know your thoughts or check out our website or follow us."
+- 4 sentences + the ask. No filler, no sign-off word ("Best," "Cheers," etc.).
 
 ---
 
